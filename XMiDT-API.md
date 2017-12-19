@@ -14,6 +14,8 @@ The response is returned in the same schema as the request is made.
 
 ```/api/v2/device```
 
+POST a JSON, MsgPack or HTTP header encoded WRP message to be sent to the specified destination in the WRP.
+
 HTTP Verbs Supported |
 -----|
 POST |
