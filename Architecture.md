@@ -3,6 +3,8 @@
 
 [Full Sized Image](https://raw.githubusercontent.com/wiki/Comcast/xmidt/xmidt-architecture.png)
 
+(An updated diagram is coming shortly.)
+
 # Design Priorities
 
 In order to make a useful service, we need to define the design priorities for the Xmidt service.
