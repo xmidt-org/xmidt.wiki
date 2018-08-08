@@ -33,7 +33,7 @@ This message is designed to be used for simple request response transactions.  U
 
 MsgPack/Json Name | HTTP Header Name | Required | Description
 ------------------|------------------|----------|-------------
-`msg_type` | `X-Xmidt-Message-Type` | **required** |The message type for the request-response.  (SHALL be 3.)
+`msg_type` | `X-Xmidt-Message-Type` | **required** |The message type for the request-response.  (SHALL be 3 in msgpack, `SimpleRequestResponse` as HTTP header.)
 `source` | `X-Xmidt-Source` | **required** | The device_id name of the device originating the request or response.
 `dest` | `X-Xmidt-Dest` | **required** | The device_id name of the target device of the request or response.
 `content_type` | `X-Xmidt-Source` | optional | The media type of the payload.
