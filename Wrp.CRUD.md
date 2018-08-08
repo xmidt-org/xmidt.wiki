@@ -32,7 +32,7 @@ These messages are designed to be used for simple RESTful for CRUD transactions.
 
 MsgPack/Json Name | HTTP Header Name | Required | Description
 -----|----|-----|------------
-`msg_type` | `X-Xmidt-Message-Type` |**required** |The message type for the CRUD interface. (5 = Create, 6 = Retrieve, 7 = Update, 8 = Delete)
+`msg_type` | `X-Xmidt-Message-Type` |**required** |The message type for the CRUD interface. For Msgack: 5 = Create, 6 = Retrieve, 7 = Update, 8 = Delete.  For HTTP headers: `Create`, `Retrieve`, `Update`, `Delete`
 `source` | `X-Xmidt-Source` | **required** | The device_id name of the device originating the request or response.
 `dest` | `X-Xmidt-Dest` | **required** | The device_id name of the target device of the request or response.
 `transaction_uuid` | `X-Xmidt-Transaction-Uuid` | **required** |The transaction key for the request and response.  The requester may have several outstanding transactions, but must ensure that each transaction is unique per destination.  This SHOULD be a UUID, but the web router SHALL NOT validate this data.  The web router SHALL treat this data as opaque.
