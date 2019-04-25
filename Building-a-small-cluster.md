@@ -1,0 +1,1 @@
+The goal of this page is to help you set up a small cluster of your own.
